@@ -1,0 +1,11 @@
+# SQLite database generated at runtime (regenerate locally)
+data/*.db
+data/*.sqlite3
+
+__pycache__/
+*.py[cod]
+.Python
+venv/
+.env
+.idea/
+.vscode/
